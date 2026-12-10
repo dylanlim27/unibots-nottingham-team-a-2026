@@ -1,0 +1,16 @@
+OBJECTIVE: To collect balls distributed across the arena and score points by depositing them into their own designated scoring net, while avoiding collisions with other robots and operating entirely without human intervention.
+
+Each match lasts 180 seconds, with 4 teams competing simultaneously in a shared arena.
+
+Robots must:
+•⁠  ⁠Navigate the arena autonomously
+•⁠  ⁠Locate and collect balls (16 orange ping pong balls (40mm diameter) and 24 magnetic ball bearings (20mm diameter, 34g) )
+•⁠  ⁠Return balls to a teams own scoring net
+•⁠  ⁠Park correctly at the end of the match
+
+Responsibilities
+Set up and calibrate camera
+Implement AprilTag detection
+Detect ping-pong balls and scoring net
+Develop high-level decision logic (search, collect, score, park)
+Adapt software to different arena zones
